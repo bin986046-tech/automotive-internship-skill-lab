@@ -1,0 +1,23 @@
+
+# Python缓存
+__pycache__/
+*.py[cod]
+
+# Python虚拟环境
+.venv/
+venv/
+
+# 环境变量和敏感配置
+.env
+.env.*
+
+# 原始数据集（仅保留本地）
+data/raw/
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+.DS_Store
+Thumbs.db
