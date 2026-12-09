@@ -21,3 +21,16 @@ data/raw/
 *.tmp
 .DS_Store
 Thumbs.db
+*.key
+.vscode/
+*.zip
+*.7z
+*.rar
+*.mp4
+*.pdf
+*.xlsx
+*.csv
+__pycache__/
+.venv/
+.vscode/
+.continue/
